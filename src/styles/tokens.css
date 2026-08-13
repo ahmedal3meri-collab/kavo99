@@ -1,0 +1,36 @@
+/* KAVO design tokens — the single source of truth.
+   Mirrors 1:1 into Figma Variables when an editor seat exists. */
+:root{
+  /* colour */
+  --kv-jet:#0A0A0A; --kv-paper:#FFFFFF; --kv-stone:#D9D4CC;
+  --kv-charcoal:#555555;      /* metadata on PAPER — 7.46:1 vs #FFF, AA */
+  --kv-meta-dark:#8C8983;     /* metadata on JET  — 5.68:1 vs #0A0A0A, AA (B11 fix) */
+  --kv-gold:#B08D57;          /* 6.40:1 on JET */
+  --kv-recess:#070708; --kv-line:#2A2A2C; --kv-line-lt:#DFDAD2;
+  --kv-edge:#2E2E30; --kv-control:#4E4E50;
+
+  /* type */
+  --kv-f-display:'Satoshi',system-ui,sans-serif;
+  --kv-f-head:'General Sans',system-ui,sans-serif;
+  --kv-f-ui:'Inter',system-ui,sans-serif;
+  --kv-f-meta:'IBM Plex Sans',ui-monospace,monospace;
+  --kv-f-ar:'IBM Plex Sans Arabic',system-ui,sans-serif;
+
+  /* spacing */
+  --kv-m:20px; --kv-gut:12px; --kv-target:44px; --kv-hair:1px;
+
+  /* motion */
+  --kv-d-mass:900ms; --kv-d-reveal:600ms; --kv-d-func:160ms; --kv-d-threshold:1400ms;
+  --kv-e-mass:cubic-bezier(.65,0,.35,1);
+  --kv-e-reveal:cubic-bezier(.16,1,.30,1);
+  --kv-e-func:cubic-bezier(.4,0,.2,1);
+
+  /* safe area */
+  --kv-safe-t:env(safe-area-inset-top,0px);
+  --kv-safe-b:env(safe-area-inset-bottom,0px);
+}
+[data-tier="LITE"]{ --kv-d-mass:450ms; --kv-d-threshold:700ms }
+[data-tier="STATIC"]{ --kv-d-mass:1ms; --kv-d-reveal:1ms; --kv-d-func:1ms; --kv-d-threshold:1ms }
+@media (prefers-reduced-motion:reduce){
+  *,*::before,*::after{ animation-duration:1ms!important; transition-duration:1ms!important }
+}

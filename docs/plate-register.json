@@ -1,0 +1,38 @@
+[
+  {
+    "id": "sealed",
+    "mobile": "/assets/plates/kavo-light-cut-sealed-mobile-master",
+    "desktop": "/assets/plates/kavo-light-cut-sealed-desktop-master",
+    "priority": true
+  },
+  {
+    "id": "threshold-partial",
+    "mobile": "/assets/plates/kavo-light-cut-threshold-partial-mobile-master",
+    "desktop": "/assets/plates/kavo-light-cut-threshold-partial-desktop-master",
+    "priority": false
+  },
+  {
+    "id": "installation",
+    "mobile": "/assets/plates/kavo-light-cut-installation-mobile-master",
+    "desktop": "/assets/plates/kavo-light-cut-installation-desktop-master",
+    "priority": false
+  },
+  {
+    "id": "record",
+    "mobile": "/assets/plates/kavo-light-cut-record-mobile-master",
+    "desktop": "/assets/plates/kavo-light-cut-record-desktop-master",
+    "priority": false
+  },
+  {
+    "id": "foundation",
+    "mobile": "/assets/plates/kavo-light-cut-foundation-mobile-master",
+    "desktop": "/assets/plates/kavo-light-cut-foundation-desktop-master",
+    "priority": false
+  },
+  {
+    "id": "threshold-deep",
+    "mobile": "/assets/plates/kavo-light-cut-threshold-deep-mobile-master",
+    "desktop": "/assets/plates/kavo-light-cut-threshold-deep-desktop-master",
+    "priority": false
+  }
+]

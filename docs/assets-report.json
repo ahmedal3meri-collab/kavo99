@@ -1,0 +1,725 @@
+{
+  "generated": "2026-08-13T08:09:15.782Z",
+  "assets": [
+    {
+      "name": "kavo-light-cut-foundation-desktop-master",
+      "intrinsic": {
+        "width": 2560,
+        "height": 1440
+      },
+      "derivatives": [
+        {
+          "file": "/assets/plates/kavo-light-cut-foundation-desktop-master-1280.avif",
+          "width": 1280,
+          "format": "avif",
+          "bytes": 6714
+        },
+        {
+          "file": "/assets/plates/kavo-light-cut-foundation-desktop-master-1280.webp",
+          "width": 1280,
+          "format": "webp",
+          "bytes": 7792
+        },
+        {
+          "file": "/assets/plates/kavo-light-cut-foundation-desktop-master-1600.avif",
+          "width": 1600,
+          "format": "avif",
+          "bytes": 8967
+        },
+        {
+          "file": "/assets/plates/kavo-light-cut-foundation-desktop-master-1600.webp",
+          "width": 1600,
+          "format": "webp",
+          "bytes": 10814
+        },
+        {
+          "file": "/assets/plates/kavo-light-cut-foundation-desktop-master-1920.avif",
+          "width": 1920,
+          "format": "avif",
+          "bytes": 11428
+        },
+        {
+          "file": "/assets/plates/kavo-light-cut-foundation-desktop-master-1920.webp",
+          "width": 1920,
+          "format": "webp",
+          "bytes": 14048
+        },
+        {
+          "file": "/assets/plates/kavo-light-cut-foundation-desktop-master-2560.avif",
+          "width": 2560,
+          "format": "avif",
+          "bytes": 14361
+        },
+        {
+          "file": "/assets/plates/kavo-light-cut-foundation-desktop-master-2560.webp",
+          "width": 2560,
+          "format": "webp",
+          "bytes": 21224
+        }
+      ]
+    },
+    {
+      "name": "kavo-light-cut-foundation-mobile-master",
+      "intrinsic": {
+        "width": 1170,
+        "height": 2532
+      },
+      "derivatives": [
+        {
+          "file": "/assets/plates/kavo-light-cut-foundation-mobile-master-390.avif",
+          "width": 390,
+          "format": "avif",
+          "bytes": 3775
+        },
+        {
+          "file": "/assets/plates/kavo-light-cut-foundation-mobile-master-390.webp",
+          "width": 390,
+          "format": "webp",
+          "bytes": 3816
+        },
+        {
+          "file": "/assets/plates/kavo-light-cut-foundation-mobile-master-780.avif",
+          "width": 780,
+          "format": "avif",
+          "bytes": 9232
+        },
+        {
+          "file": "/assets/plates/kavo-light-cut-foundation-mobile-master-780.webp",
+          "width": 780,
+          "format": "webp",
+          "bytes": 9904
+        },
+        {
+          "file": "/assets/plates/kavo-light-cut-foundation-mobile-master-1170.avif",
+          "width": 1170,
+          "format": "avif",
+          "bytes": 12801
+        },
+        {
+          "file": "/assets/plates/kavo-light-cut-foundation-mobile-master-1170.webp",
+          "width": 1170,
+          "format": "webp",
+          "bytes": 16940
+        }
+      ]
+    },
+    {
+      "name": "kavo-light-cut-installation-desktop-master",
+      "intrinsic": {
+        "width": 2560,
+        "height": 1440
+      },
+      "derivatives": [
+        {
+          "file": "/assets/plates/kavo-light-cut-installation-desktop-master-1280.avif",
+          "width": 1280,
+          "format": "avif",
+          "bytes": 5557
+        },
+        {
+          "file": "/assets/plates/kavo-light-cut-installation-desktop-master-1280.webp",
+          "width": 1280,
+          "format": "webp",
+          "bytes": 6334
+        },
+        {
+          "file": "/assets/plates/kavo-light-cut-installation-desktop-master-1600.avif",
+          "width": 1600,
+          "format": "avif",
+          "bytes": 7996
+        },
+        {
+          "file": "/assets/plates/kavo-light-cut-installation-desktop-master-1600.webp",
+          "width": 1600,
+          "format": "webp",
+          "bytes": 8916
+        },
+        {
+          "file": "/assets/plates/kavo-light-cut-installation-desktop-master-1920.avif",
+          "width": 1920,
+          "format": "avif",
+          "bytes": 10621
+        },
+        {
+          "file": "/assets/plates/kavo-light-cut-installation-desktop-master-1920.webp",
+          "width": 1920,
+          "format": "webp",
+          "bytes": 11940
+        },
+        {
+          "file": "/assets/plates/kavo-light-cut-installation-desktop-master-2560.avif",
+          "width": 2560,
+          "format": "avif",
+          "bytes": 12659
+        },
+        {
+          "file": "/assets/plates/kavo-light-cut-installation-desktop-master-2560.webp",
+          "width": 2560,
+          "format": "webp",
+          "bytes": 17868
+        }
+      ]
+    },
+    {
+      "name": "kavo-light-cut-installation-mobile-master",
+      "intrinsic": {
+        "width": 1170,
+        "height": 2532
+      },
+      "derivatives": [
+        {
+          "file": "/assets/plates/kavo-light-cut-installation-mobile-master-390.avif",
+          "width": 390,
+          "format": "avif",
+          "bytes": 3457
+        },
+        {
+          "file": "/assets/plates/kavo-light-cut-installation-mobile-master-390.webp",
+          "width": 390,
+          "format": "webp",
+          "bytes": 3614
+        },
+        {
+          "file": "/assets/plates/kavo-light-cut-installation-mobile-master-780.avif",
+          "width": 780,
+          "format": "avif",
+          "bytes": 8709
+        },
+        {
+          "file": "/assets/plates/kavo-light-cut-installation-mobile-master-780.webp",
+          "width": 780,
+          "format": "webp",
+          "bytes": 9422
+        },
+        {
+          "file": "/assets/plates/kavo-light-cut-installation-mobile-master-1170.avif",
+          "width": 1170,
+          "format": "avif",
+          "bytes": 11680
+        },
+        {
+          "file": "/assets/plates/kavo-light-cut-installation-mobile-master-1170.webp",
+          "width": 1170,
+          "format": "webp",
+          "bytes": 16592
+        }
+      ]
+    },
+    {
+      "name": "kavo-light-cut-record-desktop-master",
+      "intrinsic": {
+        "width": 2560,
+        "height": 1440
+      },
+      "derivatives": [
+        {
+          "file": "/assets/plates/kavo-light-cut-record-desktop-master-1280.avif",
+          "width": 1280,
+          "format": "avif",
+          "bytes": 5647
+        },
+        {
+          "file": "/assets/plates/kavo-light-cut-record-desktop-master-1280.webp",
+          "width": 1280,
+          "format": "webp",
+          "bytes": 6628
+        },
+        {
+          "file": "/assets/plates/kavo-light-cut-record-desktop-master-1600.avif",
+          "width": 1600,
+          "format": "avif",
+          "bytes": 7665
+        },
+        {
+          "file": "/assets/plates/kavo-light-cut-record-desktop-master-1600.webp",
+          "width": 1600,
+          "format": "webp",
+          "bytes": 9006
+        },
+        {
+          "file": "/assets/plates/kavo-light-cut-record-desktop-master-1920.avif",
+          "width": 1920,
+          "format": "avif",
+          "bytes": 9966
+        },
+        {
+          "file": "/assets/plates/kavo-light-cut-record-desktop-master-1920.webp",
+          "width": 1920,
+          "format": "webp",
+          "bytes": 11928
+        },
+        {
+          "file": "/assets/plates/kavo-light-cut-record-desktop-master-2560.avif",
+          "width": 2560,
+          "format": "avif",
+          "bytes": 11839
+        },
+        {
+          "file": "/assets/plates/kavo-light-cut-record-desktop-master-2560.webp",
+          "width": 2560,
+          "format": "webp",
+          "bytes": 18408
+        }
+      ]
+    },
+    {
+      "name": "kavo-light-cut-record-mobile-master",
+      "intrinsic": {
+        "width": 1170,
+        "height": 2532
+      },
+      "derivatives": [
+        {
+          "file": "/assets/plates/kavo-light-cut-record-mobile-master-390.avif",
+          "width": 390,
+          "format": "avif",
+          "bytes": 3571
+        },
+        {
+          "file": "/assets/plates/kavo-light-cut-record-mobile-master-390.webp",
+          "width": 390,
+          "format": "webp",
+          "bytes": 3664
+        },
+        {
+          "file": "/assets/plates/kavo-light-cut-record-mobile-master-780.avif",
+          "width": 780,
+          "format": "avif",
+          "bytes": 8351
+        },
+        {
+          "file": "/assets/plates/kavo-light-cut-record-mobile-master-780.webp",
+          "width": 780,
+          "format": "webp",
+          "bytes": 9204
+        },
+        {
+          "file": "/assets/plates/kavo-light-cut-record-mobile-master-1170.avif",
+          "width": 1170,
+          "format": "avif",
+          "bytes": 10668
+        },
+        {
+          "file": "/assets/plates/kavo-light-cut-record-mobile-master-1170.webp",
+          "width": 1170,
+          "format": "webp",
+          "bytes": 16264
+        }
+      ]
+    },
+    {
+      "name": "kavo-light-cut-sealed-desktop-master",
+      "intrinsic": {
+        "width": 2560,
+        "height": 1440
+      },
+      "derivatives": [
+        {
+          "file": "/assets/plates/kavo-light-cut-sealed-desktop-master-1280.avif",
+          "width": 1280,
+          "format": "avif",
+          "bytes": 2782
+        },
+        {
+          "file": "/assets/plates/kavo-light-cut-sealed-desktop-master-1280.webp",
+          "width": 1280,
+          "format": "webp",
+          "bytes": 3608
+        },
+        {
+          "file": "/assets/plates/kavo-light-cut-sealed-desktop-master-1600.avif",
+          "width": 1600,
+          "format": "avif",
+          "bytes": 3492
+        },
+        {
+          "file": "/assets/plates/kavo-light-cut-sealed-desktop-master-1600.webp",
+          "width": 1600,
+          "format": "webp",
+          "bytes": 5154
+        },
+        {
+          "file": "/assets/plates/kavo-light-cut-sealed-desktop-master-1920.avif",
+          "width": 1920,
+          "format": "avif",
+          "bytes": 4239
+        },
+        {
+          "file": "/assets/plates/kavo-light-cut-sealed-desktop-master-1920.webp",
+          "width": 1920,
+          "format": "webp",
+          "bytes": 6880
+        },
+        {
+          "file": "/assets/plates/kavo-light-cut-sealed-desktop-master-2560.avif",
+          "width": 2560,
+          "format": "avif",
+          "bytes": 5729
+        },
+        {
+          "file": "/assets/plates/kavo-light-cut-sealed-desktop-master-2560.webp",
+          "width": 2560,
+          "format": "webp",
+          "bytes": 10970
+        }
+      ]
+    },
+    {
+      "name": "kavo-light-cut-sealed-mobile-master",
+      "intrinsic": {
+        "width": 1170,
+        "height": 2532
+      },
+      "derivatives": [
+        {
+          "file": "/assets/plates/kavo-light-cut-sealed-mobile-master-390.avif",
+          "width": 390,
+          "format": "avif",
+          "bytes": 1520
+        },
+        {
+          "file": "/assets/plates/kavo-light-cut-sealed-mobile-master-390.webp",
+          "width": 390,
+          "format": "webp",
+          "bytes": 1584
+        },
+        {
+          "file": "/assets/plates/kavo-light-cut-sealed-mobile-master-780.avif",
+          "width": 780,
+          "format": "avif",
+          "bytes": 3140
+        },
+        {
+          "file": "/assets/plates/kavo-light-cut-sealed-mobile-master-780.webp",
+          "width": 780,
+          "format": "webp",
+          "bytes": 4334
+        },
+        {
+          "file": "/assets/plates/kavo-light-cut-sealed-mobile-master-1170.avif",
+          "width": 1170,
+          "format": "avif",
+          "bytes": 4582
+        },
+        {
+          "file": "/assets/plates/kavo-light-cut-sealed-mobile-master-1170.webp",
+          "width": 1170,
+          "format": "webp",
+          "bytes": 8262
+        }
+      ]
+    },
+    {
+      "name": "kavo-light-cut-threshold-deep-desktop-master",
+      "intrinsic": {
+        "width": 2560,
+        "height": 1440
+      },
+      "derivatives": [
+        {
+          "file": "/assets/plates/kavo-light-cut-threshold-deep-desktop-master-1280.avif",
+          "width": 1280,
+          "format": "avif",
+          "bytes": 2984
+        },
+        {
+          "file": "/assets/plates/kavo-light-cut-threshold-deep-desktop-master-1280.webp",
+          "width": 1280,
+          "format": "webp",
+          "bytes": 3434
+        },
+        {
+          "file": "/assets/plates/kavo-light-cut-threshold-deep-desktop-master-1600.avif",
+          "width": 1600,
+          "format": "avif",
+          "bytes": 4055
+        },
+        {
+          "file": "/assets/plates/kavo-light-cut-threshold-deep-desktop-master-1600.webp",
+          "width": 1600,
+          "format": "webp",
+          "bytes": 4928
+        },
+        {
+          "file": "/assets/plates/kavo-light-cut-threshold-deep-desktop-master-1920.avif",
+          "width": 1920,
+          "format": "avif",
+          "bytes": 5106
+        },
+        {
+          "file": "/assets/plates/kavo-light-cut-threshold-deep-desktop-master-1920.webp",
+          "width": 1920,
+          "format": "webp",
+          "bytes": 6712
+        },
+        {
+          "file": "/assets/plates/kavo-light-cut-threshold-deep-desktop-master-2560.avif",
+          "width": 2560,
+          "format": "avif",
+          "bytes": 7471
+        },
+        {
+          "file": "/assets/plates/kavo-light-cut-threshold-deep-desktop-master-2560.webp",
+          "width": 2560,
+          "format": "webp",
+          "bytes": 10916
+        }
+      ]
+    },
+    {
+      "name": "kavo-light-cut-threshold-deep-mobile-master",
+      "intrinsic": {
+        "width": 1170,
+        "height": 2532
+      },
+      "derivatives": [
+        {
+          "file": "/assets/plates/kavo-light-cut-threshold-deep-mobile-master-390.avif",
+          "width": 390,
+          "format": "avif",
+          "bytes": 1802
+        },
+        {
+          "file": "/assets/plates/kavo-light-cut-threshold-deep-mobile-master-390.webp",
+          "width": 390,
+          "format": "webp",
+          "bytes": 1818
+        },
+        {
+          "file": "/assets/plates/kavo-light-cut-threshold-deep-mobile-master-780.avif",
+          "width": 780,
+          "format": "avif",
+          "bytes": 4256
+        },
+        {
+          "file": "/assets/plates/kavo-light-cut-threshold-deep-mobile-master-780.webp",
+          "width": 780,
+          "format": "webp",
+          "bytes": 5116
+        },
+        {
+          "file": "/assets/plates/kavo-light-cut-threshold-deep-mobile-master-1170.avif",
+          "width": 1170,
+          "format": "avif",
+          "bytes": 7369
+        },
+        {
+          "file": "/assets/plates/kavo-light-cut-threshold-deep-mobile-master-1170.webp",
+          "width": 1170,
+          "format": "webp",
+          "bytes": 9924
+        }
+      ]
+    },
+    {
+      "name": "kavo-light-cut-threshold-partial-desktop-master",
+      "intrinsic": {
+        "width": 2560,
+        "height": 1440
+      },
+      "derivatives": [
+        {
+          "file": "/assets/plates/kavo-light-cut-threshold-partial-desktop-master-1280.avif",
+          "width": 1280,
+          "format": "avif",
+          "bytes": 5867
+        },
+        {
+          "file": "/assets/plates/kavo-light-cut-threshold-partial-desktop-master-1280.webp",
+          "width": 1280,
+          "format": "webp",
+          "bytes": 6902
+        },
+        {
+          "file": "/assets/plates/kavo-light-cut-threshold-partial-desktop-master-1600.avif",
+          "width": 1600,
+          "format": "avif",
+          "bytes": 7627
+        },
+        {
+          "file": "/assets/plates/kavo-light-cut-threshold-partial-desktop-master-1600.webp",
+          "width": 1600,
+          "format": "webp",
+          "bytes": 9574
+        },
+        {
+          "file": "/assets/plates/kavo-light-cut-threshold-partial-desktop-master-1920.avif",
+          "width": 1920,
+          "format": "avif",
+          "bytes": 9244
+        },
+        {
+          "file": "/assets/plates/kavo-light-cut-threshold-partial-desktop-master-1920.webp",
+          "width": 1920,
+          "format": "webp",
+          "bytes": 12346
+        },
+        {
+          "file": "/assets/plates/kavo-light-cut-threshold-partial-desktop-master-2560.avif",
+          "width": 2560,
+          "format": "avif",
+          "bytes": 11603
+        },
+        {
+          "file": "/assets/plates/kavo-light-cut-threshold-partial-desktop-master-2560.webp",
+          "width": 2560,
+          "format": "webp",
+          "bytes": 18806
+        }
+      ]
+    },
+    {
+      "name": "kavo-light-cut-threshold-partial-mobile-master",
+      "intrinsic": {
+        "width": 1170,
+        "height": 2532
+      },
+      "derivatives": [
+        {
+          "file": "/assets/plates/kavo-light-cut-threshold-partial-mobile-master-390.avif",
+          "width": 390,
+          "format": "avif",
+          "bytes": 2780
+        },
+        {
+          "file": "/assets/plates/kavo-light-cut-threshold-partial-mobile-master-390.webp",
+          "width": 390,
+          "format": "webp",
+          "bytes": 3026
+        },
+        {
+          "file": "/assets/plates/kavo-light-cut-threshold-partial-mobile-master-780.avif",
+          "width": 780,
+          "format": "avif",
+          "bytes": 6133
+        },
+        {
+          "file": "/assets/plates/kavo-light-cut-threshold-partial-mobile-master-780.webp",
+          "width": 780,
+          "format": "webp",
+          "bytes": 7436
+        },
+        {
+          "file": "/assets/plates/kavo-light-cut-threshold-partial-mobile-master-1170.avif",
+          "width": 1170,
+          "format": "avif",
+          "bytes": 8874
+        },
+        {
+          "file": "/assets/plates/kavo-light-cut-threshold-partial-mobile-master-1170.webp",
+          "width": 1170,
+          "format": "webp",
+          "bytes": 14050
+        }
+      ]
+    },
+    {
+      "name": "full-body",
+      "intrinsic": {
+        "width": 926,
+        "height": 1699
+      },
+      "derivatives": [
+        {
+          "file": "/assets/piece-01/full-body-342.avif",
+          "width": 342,
+          "format": "avif",
+          "bytes": 8248
+        },
+        {
+          "file": "/assets/piece-01/full-body-342.webp",
+          "width": 342,
+          "format": "webp",
+          "bytes": 10470
+        },
+        {
+          "file": "/assets/piece-01/full-body-342.jpg",
+          "width": 342,
+          "format": "jpg",
+          "bytes": 18037
+        },
+        {
+          "file": "/assets/piece-01/full-body-684.avif",
+          "width": 684,
+          "format": "avif",
+          "bytes": 22452
+        },
+        {
+          "file": "/assets/piece-01/full-body-684.webp",
+          "width": 684,
+          "format": "webp",
+          "bytes": 28982
+        },
+        {
+          "file": "/assets/piece-01/full-body-684.jpg",
+          "width": 684,
+          "format": "jpg",
+          "bytes": 51723
+        }
+      ]
+    },
+    {
+      "name": "look",
+      "intrinsic": {
+        "width": 1086,
+        "height": 1448
+      },
+      "derivatives": [
+        {
+          "file": "/assets/piece-01/look-342.avif",
+          "width": 342,
+          "format": "avif",
+          "bytes": 5294
+        },
+        {
+          "file": "/assets/piece-01/look-342.webp",
+          "width": 342,
+          "format": "webp",
+          "bytes": 6888
+        },
+        {
+          "file": "/assets/piece-01/look-342.jpg",
+          "width": 342,
+          "format": "jpg",
+          "bytes": 11944
+        },
+        {
+          "file": "/assets/piece-01/look-684.avif",
+          "width": 684,
+          "format": "avif",
+          "bytes": 14716
+        },
+        {
+          "file": "/assets/piece-01/look-684.webp",
+          "width": 684,
+          "format": "webp",
+          "bytes": 19256
+        },
+        {
+          "file": "/assets/piece-01/look-684.jpg",
+          "width": 684,
+          "format": "jpg",
+          "bytes": 34933
+        },
+        {
+          "file": "/assets/piece-01/look-1026.avif",
+          "width": 1026,
+          "format": "avif",
+          "bytes": 27982
+        },
+        {
+          "file": "/assets/piece-01/look-1026.webp",
+          "width": 1026,
+          "format": "webp",
+          "bytes": 35862
+        },
+        {
+          "file": "/assets/piece-01/look-1026.jpg",
+          "width": 1026,
+          "format": "jpg",
+          "bytes": 69201
+        }
+      ]
+    }
+  ]
+}
